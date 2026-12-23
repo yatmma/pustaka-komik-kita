@@ -1,21 +1,18 @@
 [
   {
-    "id": "ep1",
-    "title": "Kenapa Kita Harus Makan?",
-    "series": "Seri Edukasi Balok",
-    "ambience": "ceria",
-    "date": "2026-12-23",
-    "pdf": "komik.pdf"
-  }
-]
-
-[
-  {
     "id": "ep2",
     "title": "Kenapa Kita Harus Sikat Gigi & Tidur Malam?",
     "series": "Seri Edukasi Balok",
     "ambience": "misteri",
     "date": "2026-12-23",
     "pdf": "komik/komik2.pdf"
+  },
+  {
+    "id": "ep1",
+    "title": "Kenapa Kita Harus Makan?",
+    "series": "Seri Edukasi Balok",
+    "ambience": "ceria",
+    "date": "2026-12-23",
+    "pdf": "komik.pdf"
   }
 ]
